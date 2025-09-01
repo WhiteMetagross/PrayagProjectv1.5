@@ -1,6 +1,7 @@
 # OBB and Tracking Dataset Generator.:
 
 **Created by Mridankan Mandal (RedZapdos123, or WhiteMetagross).**
+**Note: This project has been tested on a Windows 11 Laptop with a RTX 4060 8GB VRAM, CUDA 12.1, Python 3.11, and PyTorch 2.1.1.**
 
 ## 1. Project Overview:
 
@@ -227,5 +228,6 @@ This file contains the exact same data as the CSV, but structured as a JSON arra
 ### Visualization Files:
 
 *(Location: `output/visualizations/{scene_name}/`)*
+
 
   * `{scene_name}_tracked.mp4`: An MP4 video file showing the original video with Oriented Bounding Boxes, track IDs, and trajectory trails rendered on top of each tracked object.
